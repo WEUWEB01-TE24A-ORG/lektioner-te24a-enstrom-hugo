@@ -34,15 +34,21 @@ background-color: #aaefdfff;
 }
 
 .kontainer {
+    border-color: #9ee37dff;
+    border-style: solid;
+    border-radius: 10px;
     background-color: #358600ff;
 width: 800px;
-height: 1000px;
+height: 1110px;
 margin: auto;
 }
 
 /* boxars utseende */
 
 header {
+    border-color: #9ee37dff;
+    border-style: solid;
+    border-radius: 10px;
 
     h1 {
         color: #a40808;
@@ -75,6 +81,9 @@ header {
 }
 
 main {
+    border-color: #9ee37dff;
+    border-style: solid;
+    border-radius: 10px;
     background-color: #be4040;
     border-radius: 10px;
     text-align: center;
@@ -108,28 +117,37 @@ main {
     margin-right: auto;
 }
 p {
-    
-    padding: 10px;
+    border-style: solid;
+    border-color: #9ee37dff;
+    border-radius: 10px;
+    background-color: #aaefdfff;
+    padding: 15px;
 }
 }
 footer {
-    ul {
-        margin-left: 150px;
-        font-family: "Cinzel", serif;
-        font-optical-sizing: auto;
-        font-style: normal;
+    border-color: #9ee37dff;
+    border-style: solid;
+    border-radius: 10px;
+
+    .video {
+        border-color: #9ee37dff;
+    border-style: solid;
+    border-radius: 10px;
+
+        
+        width: 565px;
+        height: 320px;
+        margin-left: 110px;
+       
     }
-.memory {
-    padding: 10px;
-    display: flex;
-}
+   
 a {
     color: #000000;
     text-decoration: none;
     font-size: 20px;
 }
 p {
-    background-color: #be4040;
+    
     margin-top: 50px;
     font-size: 20px;
 }
